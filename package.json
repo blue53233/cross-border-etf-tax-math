@@ -1,0 +1,54 @@
+{
+  "name": "cross-border-etf-tax-math",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency TypeScript engine & CLI for 3-layer cross-border ETF dividend withholding (US 40-Act vs UCITS Physical vs IRC 871(m) Swap), nonresident US estate tax (IRC 2101), and ISO-6166 ISIN validation.",
+  "homepage": "https://finradarresearch.com/tools/etf-tax-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blue53233/cross-border-etf-tax-math.git"
+  },
+  "author": "FinRadar Research (https://finradarresearch.com)",
+  "keywords": [
+    "etf",
+    "ucits",
+    "withholding-tax",
+    "estate-tax",
+    "irc-871m",
+    "isin",
+    "iso-6166",
+    "quantitative-finance",
+    "typescript"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "etf-tax-math": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "node --test tests/tax-math.test.mjs",
+    "cli": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}

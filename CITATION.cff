@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these cross-border ETF withholding or nonresident US estate-tax equations in research, spreadsheets, or software, please cite this package."
+title: "cross-border-etf-tax-math: 3-Layer Cross-Border ETF Withholding, IRC 871(m) Swap, and Nonresident US Estate-Tax Reference Engine"
+version: 1.0.0
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - name: "FinRadar Research"
+    website: "https://finradarresearch.com"
+repository-code: "https://github.com/blue53233/cross-border-etf-tax-math"
+url: "https://finradarresearch.com/tools/etf-tax-calculator/"
+keywords:
+  - "cross-border ETF"
+  - "UCITS"
+  - "withholding tax"
+  - "IRC 871(m)"
+  - "US estate tax"
+  - "ISO-6166 ISIN"
